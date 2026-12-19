@@ -1,7 +1,7 @@
 // Legacy game module extracted verbatim from legacy/Ultimate Football.html (Phase 0).
 // Identifiers are being renamed progressively; see docs/NAMES.md.
 import * as THREE from 'three';
-import { Character } from './render3d/character.js';
+import { Character, characterAssets } from './render3d/character.js';
 import { SPONSORS as SPONSOR_LIST } from './world/sponsors.js';
 import { createEnvironment, buildBall, buildNet, makeBlob, BALL_R, WEATHER_NAMES, isRain, isDark, migrateWeather } from './render3d/environment.js';
 import { buildStadium, stadiumFor, STADIUMS } from './render3d/stadium.js';

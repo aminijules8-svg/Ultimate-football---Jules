@@ -113,7 +113,7 @@ export function runEnhancedIntro(onComplete) {
             o.start(t2);
             o.stop(t2 + 5.2);
           });
-        }, i * 80);
+        }, chordIndex * 80);
       });
     }, 3000);
   };
